@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Davi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="fade-in">
+    <h1>Portfólio de Davi</h1>
+    <p>Um jovem estudante de informática para internet.</p>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Seção Sobre -->
+    <section id="sobre" class="fade-in about-section">
+      <div class="about-text">
+        <h2>Sobre mim</h2>
+        <p>Sou Davi, apaixonado por tecnologia e desenvolvimento web. Estou aprendendo HTML, CSS, JavaScript e frameworks modernos. Busco criar projetos práticos e inovadores.</p>
+      </div>
+      <div class="about-photo">
+        <img src="davi.jpg" alt="Foto de Davi">
+      </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projetos" class="fade-in">
+      <h2>Projetos</h2>
+      <div class="projects">
+        <article class="fade-in project-card">
+          <div class="project-image">
+            <img src="spotfy.jpg" alt="Projeto 1">
+          </div>
+          <div class="project-info">
+            <h3>Spotfy.</h3>
+            <p>Descrição do meu app "spotfy", mostrando tecnologias utilizadas e objetivo.</p>
+            <a href="https://www.figma.com/proto/FHo11vOX1zIwGy8bNg8erS/trabalho-spotfy?node-id=12-13&starting-point-node-id=12%3A13" target="_blank" class="project-btn">Ver Projeto</a>
+          </div>
+        </article>
+
+           
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="fade-in">
+      <h2>Contato</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+        <p id="notice"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="fade-in">
+    <p>&copy; <span id="year"></span> Davi. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
